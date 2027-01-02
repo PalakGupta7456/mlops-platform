@@ -1,0 +1,23 @@
+artifact_path: file:///home/runner/work/mlops-platform/mlops-platform/state/mlartifacts/models/m-894d6ed1eabb4c7b9655aab6e5c39e3d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.16
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.10.0
+    skops_trusted_types: null
+mlflow_version: 3.19.0
+model_id: m-894d6ed1eabb4c7b9655aab6e5c39e3d
+model_size_bytes: 4016403
+model_uuid: m-894d6ed1eabb4c7b9655aab6e5c39e3d
+prompts: null
+run_id: b8d3cc94dfbc43e9a67a91e21b4c4c45
+utc_time_created: '2026-12-27 23:20:44.959077'
